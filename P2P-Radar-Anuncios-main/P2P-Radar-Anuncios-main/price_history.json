@@ -4,14 +4,6 @@
     "fiat": "COP",
     "registros": [
       {
-        "ts": "2026-12-14T16:30:20.300356+00:00",
-        "buy_price": 3468.9,
-        "sell_price": 3474.04,
-        "taker_buy": 3465.0,
-        "taker_sell": 3474.05,
-        "spread_pct": 0.1482
-      },
-      {
         "ts": "2026-12-14T16:45:17.359954+00:00",
         "buy_price": 3472.39,
         "sell_price": 3477.26,
@@ -8066,6 +8058,14 @@
         "taker_buy": 3385.0,
         "taker_sell": 3395.0,
         "spread_pct": 0.0222
+      },
+      {
+        "ts": "2026-12-24T19:45:24.299436+00:00",
+        "buy_price": 3387.6,
+        "sell_price": 3386.7,
+        "taker_buy": 3385.0,
+        "taker_sell": 3390.0,
+        "spread_pct": -0.0265
       }
     ]
   },
@@ -8073,14 +8073,6 @@
     "nombre": "Nequi",
     "fiat": "COP",
     "registros": [
-      {
-        "ts": "2026-12-14T16:30:22.656267+00:00",
-        "buy_price": 3473.99,
-        "sell_price": 3474.03,
-        "taker_buy": 3473.98,
-        "taker_sell": 3474.05,
-        "spread_pct": 0.0013
-      },
       {
         "ts": "2026-12-14T16:45:20.048952+00:00",
         "buy_price": 3472.39,
@@ -16136,6 +16128,14 @@
         "taker_buy": 3382.0,
         "taker_sell": 3380.5,
         "spread_pct": -0.158
+      },
+      {
+        "ts": "2026-12-24T19:45:26.669182+00:00",
+        "buy_price": 3387.6,
+        "sell_price": 3386.3,
+        "taker_buy": 3385.0,
+        "taker_sell": 3390.0,
+        "spread_pct": -0.0383
       }
     ]
   },
@@ -16143,14 +16143,6 @@
     "nombre": "Daviplata",
     "fiat": "COP",
     "registros": [
-      {
-        "ts": "2026-12-14T16:30:25.004469+00:00",
-        "buy_price": 3474.12,
-        "sell_price": 3475.52,
-        "taker_buy": 3473.99,
-        "taker_sell": 3477.0,
-        "spread_pct": 0.0401
-      },
       {
         "ts": "2026-12-14T16:45:22.515275+00:00",
         "buy_price": 3474.49,
@@ -24206,6 +24198,14 @@
         "taker_buy": 3382.0,
         "taker_sell": 3400.0,
         "spread_pct": -0.0507
+      },
+      {
+        "ts": "2026-12-24T19:45:29.034985+00:00",
+        "buy_price": 3390.55,
+        "sell_price": 3384.41,
+        "taker_buy": 3390.49,
+        "taker_sell": 3400.0,
+        "spread_pct": -0.1809
       }
     ]
   },
@@ -24213,14 +24213,6 @@
     "nombre": "Llaves Bre-B",
     "fiat": "COP",
     "registros": [
-      {
-        "ts": "2026-12-14T16:30:27.357634+00:00",
-        "buy_price": 3473.49,
-        "sell_price": 3474.03,
-        "taker_buy": 3473.0,
-        "taker_sell": 3474.03,
-        "spread_pct": 0.0154
-      },
       {
         "ts": "2026-12-14T16:45:25.077675+00:00",
         "buy_price": 3472.69,
@@ -32276,6 +32268,14 @@
         "taker_buy": 3382.0,
         "taker_sell": 3375.0,
         "spread_pct": -0.2953
+      },
+      {
+        "ts": "2026-12-24T19:45:31.410402+00:00",
+        "buy_price": 3390.25,
+        "sell_price": 3377.91,
+        "taker_buy": 3390.0,
+        "taker_sell": 3381.0,
+        "spread_pct": -0.3639
       }
     ]
   }
